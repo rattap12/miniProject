@@ -3,17 +3,28 @@ export function Aboutpage() {
 
         <section class="bg-[#EDE5DB] px-6 py-20 text-center">
 
-            <p class="text-sm tracking-[0.3em] text-[#947B62]">
-                ABOUT US
-            </p>
+         <p class="text-sm tracking-[0.3em] text-[#947B62]">
+             ABOUT US
+         </p>
 
-            <h1 class="mt-4 text-4xl font-bold text-[#705B47]">
-                About COZY ROOM
-            </h1>
+         <h1 class="mt-4 text-4xl font-bold text-[#705B47]">
+        About COZY ROOM
+         </h1>
 
             <p class="mt-5 text-[#8B7967]">
-                A little comfort makes a big difference.
+             A little comfort makes a big difference.
             </p>
+
+         <!-- About Image -->
+            <div class="mx-auto mt-10 max-w-5xl overflow-hidden rounded-3xl shadow-lg">
+
+                <img
+                 src="/images/house.jpg"
+                    alt="About COZY ROOM"
+                    class="h-[300px] w-full object-cover md:h-[450px]"
+                />
+
+            </div>
 
         </section>
 
